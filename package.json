@@ -1,0 +1,8 @@
+{
+  "name": "uniswap-v3-flash-arb",
+  "version": "1.0.0",
+  "dependencies": {
+    "@uniswap/v3-core": "^1.0.1",
+    "@openzeppelin/contracts": "^5.0.0"
+  }
+}
